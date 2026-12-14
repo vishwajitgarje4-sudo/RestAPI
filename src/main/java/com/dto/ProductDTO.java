@@ -8,10 +8,10 @@ import lombok.Setter;
 public class ProductDTO {
 	
 	
-	private String name;
-	private String description;
-	private double price;
-	private boolean inStock;
+	private String Pname;
+	private String Pdescription;
+	private double Pprice;
+	private boolean PinStock;
 	
 	
 	
